@@ -1,5 +1,5 @@
 Welcome to the VoxelEngine wiki!
 
 * Design Goals
-  * Features
+  * [Features](https://github.com/airjp73/VoxelEngine/wiki/Features)
   * Development To-Do list
