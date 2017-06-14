@@ -7,5 +7,5 @@
 - [ ] Make meshing more modular so that it can be used with more than just terrain
 
 ### Basic Interaction with terrain
-- [ ] Voxel Placement
+- [ ] Voxel placement and removal
 - [ ] Terrain collision and player movement
