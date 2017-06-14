@@ -7,4 +7,4 @@ Data for each chunk is stored in a `Chunk` object. This includes:
 
 Specific voxels can be accessed on both a local level through `Chunk::getVoxel` as well as a global level through `World::getVoxel`.
 
-Chunks are currently stored in the world as a `std::vector<Chunk>`. This will require looping through every chunk in order to find specific chunks. Down the road as the engine becomes more and more fleshed out, it may become necessary to switch to a more flexible data structure.
+Chunks are currently stored in the world as a `std::vector<Chunk>`. This will require looping through every chunk in order to find specific chunks. This will need to be switched to a more flexible data structure.
