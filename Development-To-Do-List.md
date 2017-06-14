@@ -1,5 +1,11 @@
 ### Basic Terrain
-* Design data structure for terrain data
-* Create efficient meshing of terrain data
-* Basic terrain generation
-* Basic physics/terrain collision and player movement
+- [ ] Design data structure for terrain data
+- [ ] Basic terrain generation
+- [X] Create efficient meshing of terrain data
+
+### Slight Refactor
+- [ ] Make meshing more modular so that it can be used with more than just terrain
+
+### Basic Interaction with terrain
+- [ ] Voxel Placement
+- [ ] Terrain collision and player movement
