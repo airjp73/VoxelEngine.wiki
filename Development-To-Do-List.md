@@ -2,6 +2,7 @@
 - [X] Design data structure for terrain data
 - [ ] Basic terrain generation
 - [X] Create efficient meshing of terrain data
+- [ ] Further optimize meshing by sharing vertices
 
 ### Multithreading
 - [ ] Implement a task-based multithreading system
