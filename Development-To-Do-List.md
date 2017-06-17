@@ -1,5 +1,5 @@
 ### Basic Terrain
-- [ ] Design data structure for terrain data
+- [X] Design data structure for terrain data
 - [ ] Basic terrain generation
 - [X] Create efficient meshing of terrain data
 
