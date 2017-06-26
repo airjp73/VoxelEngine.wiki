@@ -5,7 +5,7 @@
 - [ ] Further optimize meshing by sharing vertices
 
 ### Multithreading
-- [ ] Implement a task-based multithreading system
+- [X] Implement a task-based multithreading system
 
 ### Slight Refactor
 - [ ] Make meshing more modular so that it can be used with more than just terrain
