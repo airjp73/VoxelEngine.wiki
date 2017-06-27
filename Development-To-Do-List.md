@@ -8,6 +8,7 @@
 - [X] Implement a task-based multithreading system
 
 ### Slight Refactor
+- [ ] World needs to be refactored into 2 classes (one for gameplay and one for managing chunk data). Current version is getting messy.
 - [ ] Make meshing more modular so that it can be used with more than just terrain
 
 ### Basic Interaction with terrain
